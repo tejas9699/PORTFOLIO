@@ -1,0 +1,84 @@
+@media (max-width : 320px) {
+  #intro {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .introduction-box {
+    margin: 50px auto;
+    width: 250px;
+    height: 120px;
+  }
+
+  .greet,
+  .f-name,
+  .l-name,
+  .f-role-name,
+  .l-role-name {
+    font-size: 20px;
+  }
+
+  .photo {
+    margin-left: 5px;
+    margin-top: 10px;
+    height: 250px;
+    width: 260px;
+  }
+
+  .photo-img {
+    padding: 0.5rem;
+  }
+
+  #about,
+  .h1 {
+    margin-left: 25px;
+    font-size: 20px;
+    color: #2c6b88;
+  }
+
+  .resume-a {
+    margin-left: 65px;
+  }
+
+  .skills {
+    /* background: green; */
+    height: 700px;
+  }
+
+  .skill-list {
+    flex-direction: column;
+    margin-left: 25px;
+    height: 390px;
+    /* background-color: red; */
+  }
+
+  .img {
+    height: 70px;
+    width: 70px;
+  }
+
+  #footer{
+    /* height: 100px; */
+    /* background: red; */
+  }
+  
+
+  .contact {
+    color: white;
+    margin-left: 6rem;
+  }
+
+  .contact-info {
+    margin-left: 2rem;
+    display: flex;
+    gap: 1rem;
+    color: #f3dede;
+  }
+
+  .social {
+    height: 50px;
+    width: 400px;
+    margin-left: 2rem;
+  }
+
+}
